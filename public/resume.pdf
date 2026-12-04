@@ -1,0 +1,88 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 1453 >>
+stream
+BT
+/F1 13 Tf
+17 TL
+54 780 Td
+(NGHIA LE) Tj
+T*
+(AI Engineer & Full-Stack Developer - Ho Chi Minh City, Vietnam) Tj
+T*
+(devminhnghia2610@gmail.com | github.com/MinhNghia2610 | linkedin.com/in/nghia-le-045377245) Tj
+T*
+() Tj
+T*
+(PROFILE) Tj
+T*
+(AI Engineer and full-stack developer building production-ready RAG systems,) Tj
+T*
+(LLM-powered assistants and the web apps around them. AI-native workflow:) Tj
+T*
+(Claude for architecture, Cursor for implementation, multi-model review.) Tj
+T*
+() Tj
+T*
+(SELECTED PROJECTS) Tj
+T*
+(AIOS - AI-native operating system on Arch Linux \(Python core, Rust sandboxing\)) Tj
+T*
+(RAG Chatbot System - FAISS + sentence-transformers, OpenAI + local fallback) Tj
+T*
+(OLLIE - Vietnamese-first AI voice assistant \(Gemini 2.5 Flash, STT/TTS\)) Tj
+T*
+(Vest E-Commerce - Next.js client, NestJS API, PostgreSQL \(Turborepo\)) Tj
+T*
+(ChefBot - AI kitchen assistant \(Python, Flask, OpenAI\)) Tj
+T*
+(Restaurant POS + AI Chatbot - React, Vite, Ollama + Llama 3) Tj
+T*
+() Tj
+T*
+(SKILLS) Tj
+T*
+(AI: RAG, FAISS, OpenAI, Gemini, Llama 3, Ollama, Prompt Engineering) Tj
+T*
+(Frontend: React, Next.js, TypeScript, Tailwind CSS, Vite) Tj
+T*
+(Backend: Node.js, NestJS, Flask, REST APIs, JWT Auth) Tj
+T*
+(Data: PostgreSQL, Redis, Prisma, SQLite, Docker) Tj
+T*
+(Tools: Git, GitHub Actions, n8n, Turborepo, pnpm, Linux) Tj
+T*
+() Tj
+T*
+(EDUCATION) Tj
+T*
+(ICS 421 - Database Management Systems capstone, University of Advanced Technology) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001746 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1816
+%%EOF
